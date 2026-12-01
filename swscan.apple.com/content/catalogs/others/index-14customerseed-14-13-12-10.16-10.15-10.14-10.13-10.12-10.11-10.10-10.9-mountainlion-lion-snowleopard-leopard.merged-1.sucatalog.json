@@ -1,7 +1,7 @@
 {
   "ApplePostURL": "",
   "CatalogVersion": 2,
-  "IndexDate": "2026-11-20T19:47:19Z",
+  "IndexDate": "2026-11-30T22:11:25Z",
   "Products": {
     "001-04272": {
       "Distributions": {
@@ -57366,56 +57366,6 @@
       "PostDate": "2026-09-28T17:27:06Z",
       "State": "ramped"
     },
-    "142-29017": {
-      "Distributions": {
-        "English": "https://swdist.apple.com/content/downloads/45/14/142-29017-A_HRGEUCWYKG/x3pa3ukv477qmb2tdqzrctkce2zgww6o1i/142-29017.English.dist"
-      },
-      "ExtendedMetaInfo": {
-        "InstallAssistantPackageIdentifiers": {
-          "InstallInfo": "com.apple.plist.InstallInfo",
-          "MobileAssetUpdateBundlePlist": "com.apple.plist.MobileAsset.MacSoftwareUpdate",
-          "SharedSupport": "com.apple.pkg.InstallAssistant.Seed.macOS27Seed",
-          "UpdateBrain": "com.apple.zip.UpdateBrain"
-        }
-      },
-      "Packages": [
-        {
-          "Digest": "634117d2e5bb99e9b59a6560b8fd80b0efa7da67",
-          "IntegrityDataSize": 64508,
-          "IntegrityDataURL": "https://swcdn.apple.com/content/downloads/45/14/142-29017-A_HRGEUCWYKG/x3pa3ukv477qmb2tdqzrctkce2zgww6o1i/InstallAssistant.pkg.integrityDataV1",
-          "MetadataURL": "https://swdist.apple.com/content/downloads/45/14/142-29017-A_HRGEUCWYKG/x3pa3ukv477qmb2tdqzrctkce2zgww6o1i/InstallAssistant.pkm",
-          "Size": 18761535154,
-          "URL": "https://swcdn.apple.com/content/downloads/45/14/142-29017-A_HRGEUCWYKG/x3pa3ukv477qmb2tdqzrctkce2zgww6o1i/InstallAssistant.pkg"
-        },
-        {
-          "Digest": "83ddb5ff9762386f70badcf5122b6de604f31bc7",
-          "IntegrityDataSize": 104,
-          "IntegrityDataURL": "https://swcdn.apple.com/content/downloads/45/14/142-29017-A_HRGEUCWYKG/x3pa3ukv477qmb2tdqzrctkce2zgww6o1i/MajorOSInfo.pkg.integrityDataV1",
-          "MetadataURL": "https://swdist.apple.com/content/downloads/45/14/142-29017-A_HRGEUCWYKG/x3pa3ukv477qmb2tdqzrctkce2zgww6o1i/MajorOSInfo.pkm",
-          "Size": 5011687,
-          "URL": "https://swcdn.apple.com/content/downloads/45/14/142-29017-A_HRGEUCWYKG/x3pa3ukv477qmb2tdqzrctkce2zgww6o1i/MajorOSInfo.pkg"
-        },
-        {
-          "IntegrityDataSize": 104,
-          "IntegrityDataURL": "https://swcdn.apple.com/content/downloads/45/14/142-29017-A_HRGEUCWYKG/x3pa3ukv477qmb2tdqzrctkce2zgww6o1i/InstallInfo.plist.integrityDataV1",
-          "Size": 181,
-          "URL": "https://swcdn.apple.com/content/downloads/45/14/142-29017-A_HRGEUCWYKG/x3pa3ukv477qmb2tdqzrctkce2zgww6o1i/InstallInfo.plist"
-        },
-        {
-          "IntegrityDataSize": 104,
-          "IntegrityDataURL": "https://swcdn.apple.com/content/downloads/45/14/142-29017-A_HRGEUCWYKG/x3pa3ukv477qmb2tdqzrctkce2zgww6o1i/UpdateBrain.zip.integrityDataV1",
-          "Size": 7170878,
-          "URL": "https://swcdn.apple.com/content/downloads/45/14/142-29017-A_HRGEUCWYKG/x3pa3ukv477qmb2tdqzrctkce2zgww6o1i/UpdateBrain.zip"
-        },
-        {
-          "IntegrityDataSize": 104,
-          "IntegrityDataURL": "https://swcdn.apple.com/content/downloads/45/14/142-29017-A_HRGEUCWYKG/x3pa3ukv477qmb2tdqzrctkce2zgww6o1i/com_apple_MobileAsset_MacSoftwareUpdate.plist.integrityDataV1",
-          "Size": 1789521,
-          "URL": "https://swcdn.apple.com/content/downloads/45/14/142-29017-A_HRGEUCWYKG/x3pa3ukv477qmb2tdqzrctkce2zgww6o1i/com_apple_MobileAsset_MacSoftwareUpdate.plist"
-        }
-      ],
-      "PostDate": "2026-11-16T19:27:54Z"
-    },
     "142-29076": {
       "Distributions": {
         "ar": "https://swdist.apple.com/content/downloads/40/07/142-29076-A_6YWUMIF5YF/zzair140d5bzfeszdret85nlaw8u00tdoa/142-29076.ar.dist",
@@ -58045,48 +57995,98 @@
       "PostDate": "2026-11-20T18:01:49Z",
       "ServerMetadataURL": "https://swcdn.apple.com/content/downloads/56/18/142-67625-A_5N3HK2KT1M/0xbuy7fo892izje6rby408oqb8369drez7/XProtectPlistConfigData_10_15.smd"
     },
-    "142-68039": {
+    "142-68308": {
       "Distributions": {
-        "Dutch": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.Dutch.dist",
-        "English": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.English.dist",
-        "French": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.French.dist",
-        "German": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.German.dist",
-        "Italian": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.Italian.dist",
-        "Japanese": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.Japanese.dist",
-        "Spanish": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.Spanish.dist",
-        "ar": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.ar.dist",
-        "ca": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.ca.dist",
-        "cs": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.cs.dist",
-        "da": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.da.dist",
-        "el": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.el.dist",
-        "en_AU": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.en_AU.dist",
-        "en_GB": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.en_GB.dist",
-        "es_419": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.es_419.dist",
-        "fi": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.fi.dist",
-        "fr_CA": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.fr_CA.dist",
-        "he": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.he.dist",
-        "hi": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.hi.dist",
-        "hr": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.hr.dist",
-        "hu": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.hu.dist",
-        "id": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.id.dist",
-        "ko": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.ko.dist",
-        "ms": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.ms.dist",
-        "no": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.no.dist",
-        "pl": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.pl.dist",
-        "pt": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.pt.dist",
-        "pt_PT": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.pt_PT.dist",
-        "ro": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.ro.dist",
-        "ru": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.ru.dist",
-        "sk": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.sk.dist",
-        "sl": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.sl.dist",
-        "sv": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.sv.dist",
-        "th": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.th.dist",
-        "tr": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.tr.dist",
-        "uk": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.uk.dist",
-        "vi": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.vi.dist",
-        "zh_CN": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.zh_CN.dist",
-        "zh_HK": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.zh_HK.dist",
-        "zh_TW": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/142-68039.zh_TW.dist"
+        "English": "https://swdist.apple.com/content/downloads/38/37/142-68308-A_7S445YKLWQ/6d14zqq0ilxw3in70mvses07vx2ophpg1r/142-68308.English.dist"
+      },
+      "ExtendedMetaInfo": {
+        "InstallAssistantPackageIdentifiers": {
+          "InstallInfo": "com.apple.plist.InstallInfo",
+          "MobileAssetUpdateBundlePlist": "com.apple.plist.MobileAsset.MacSoftwareUpdate",
+          "SharedSupport": "com.apple.pkg.InstallAssistant.Seed.macOS27Seed",
+          "UpdateBrain": "com.apple.zip.UpdateBrain"
+        }
+      },
+      "Packages": [
+        {
+          "Digest": "3522df937b7bd1022edc9c24703a90f8ccc04e0a",
+          "IntegrityDataSize": 104,
+          "IntegrityDataURL": "https://swcdn.apple.com/content/downloads/38/37/142-68308-A_7S445YKLWQ/6d14zqq0ilxw3in70mvses07vx2ophpg1r/MajorOSInfo.pkg.integrityDataV1",
+          "MetadataURL": "https://swdist.apple.com/content/downloads/38/37/142-68308-A_7S445YKLWQ/6d14zqq0ilxw3in70mvses07vx2ophpg1r/MajorOSInfo.pkm",
+          "Size": 5011631,
+          "URL": "https://swcdn.apple.com/content/downloads/38/37/142-68308-A_7S445YKLWQ/6d14zqq0ilxw3in70mvses07vx2ophpg1r/MajorOSInfo.pkg"
+        },
+        {
+          "Digest": "dd2bf34dae2124efc56621fb448374531e9a4b57",
+          "IntegrityDataSize": 64472,
+          "IntegrityDataURL": "https://swcdn.apple.com/content/downloads/38/37/142-68308-A_7S445YKLWQ/6d14zqq0ilxw3in70mvses07vx2ophpg1r/InstallAssistant.pkg.integrityDataV1",
+          "MetadataURL": "https://swdist.apple.com/content/downloads/38/37/142-68308-A_7S445YKLWQ/6d14zqq0ilxw3in70mvses07vx2ophpg1r/InstallAssistant.pkm",
+          "Size": 18754553255,
+          "URL": "https://swcdn.apple.com/content/downloads/38/37/142-68308-A_7S445YKLWQ/6d14zqq0ilxw3in70mvses07vx2ophpg1r/InstallAssistant.pkg"
+        },
+        {
+          "IntegrityDataSize": 104,
+          "IntegrityDataURL": "https://swcdn.apple.com/content/downloads/38/37/142-68308-A_7S445YKLWQ/6d14zqq0ilxw3in70mvses07vx2ophpg1r/InstallInfo.plist.integrityDataV1",
+          "Size": 181,
+          "URL": "https://swcdn.apple.com/content/downloads/38/37/142-68308-A_7S445YKLWQ/6d14zqq0ilxw3in70mvses07vx2ophpg1r/InstallInfo.plist"
+        },
+        {
+          "IntegrityDataSize": 104,
+          "IntegrityDataURL": "https://swcdn.apple.com/content/downloads/38/37/142-68308-A_7S445YKLWQ/6d14zqq0ilxw3in70mvses07vx2ophpg1r/UpdateBrain.zip.integrityDataV1",
+          "Size": 7170849,
+          "URL": "https://swcdn.apple.com/content/downloads/38/37/142-68308-A_7S445YKLWQ/6d14zqq0ilxw3in70mvses07vx2ophpg1r/UpdateBrain.zip"
+        },
+        {
+          "IntegrityDataSize": 104,
+          "IntegrityDataURL": "https://swcdn.apple.com/content/downloads/38/37/142-68308-A_7S445YKLWQ/6d14zqq0ilxw3in70mvses07vx2ophpg1r/com_apple_MobileAsset_MacSoftwareUpdate.plist.integrityDataV1",
+          "Size": 1789525,
+          "URL": "https://swcdn.apple.com/content/downloads/38/37/142-68308-A_7S445YKLWQ/6d14zqq0ilxw3in70mvses07vx2ophpg1r/com_apple_MobileAsset_MacSoftwareUpdate.plist"
+        }
+      ],
+      "PostDate": "2026-11-30T21:55:53Z"
+    },
+    "142-68502": {
+      "Distributions": {
+        "Dutch": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.Dutch.dist",
+        "English": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.English.dist",
+        "French": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.French.dist",
+        "German": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.German.dist",
+        "Italian": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.Italian.dist",
+        "Japanese": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.Japanese.dist",
+        "Spanish": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.Spanish.dist",
+        "ar": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.ar.dist",
+        "ca": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.ca.dist",
+        "cs": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.cs.dist",
+        "da": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.da.dist",
+        "el": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.el.dist",
+        "en_AU": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.en_AU.dist",
+        "en_GB": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.en_GB.dist",
+        "es_419": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.es_419.dist",
+        "fi": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.fi.dist",
+        "fr_CA": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.fr_CA.dist",
+        "he": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.he.dist",
+        "hi": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.hi.dist",
+        "hr": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.hr.dist",
+        "hu": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.hu.dist",
+        "id": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.id.dist",
+        "ko": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.ko.dist",
+        "ms": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.ms.dist",
+        "no": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.no.dist",
+        "pl": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.pl.dist",
+        "pt": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.pt.dist",
+        "pt_PT": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.pt_PT.dist",
+        "ro": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.ro.dist",
+        "ru": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.ru.dist",
+        "sk": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.sk.dist",
+        "sl": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.sl.dist",
+        "sv": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.sv.dist",
+        "th": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.th.dist",
+        "tr": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.tr.dist",
+        "uk": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.uk.dist",
+        "vi": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.vi.dist",
+        "zh_CN": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.zh_CN.dist",
+        "zh_HK": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.zh_HK.dist",
+        "zh_TW": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/142-68502.zh_TW.dist"
       },
       "ExtendedMetaInfo": {
         "BridgeOSPredicateProductOrdering": "24.16.6005.0.0",
@@ -58096,24 +58096,24 @@
       },
       "Packages": [
         {
-          "Digest": "203043871c5454a13fc37f900aa5b5f5d979d5e7",
-          "IntegrityDataSize": 2048,
-          "IntegrityDataURL": "https://swcdn.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/BridgeOSUpdateCustomer.pkg.integrityDataV1",
-          "MetadataURL": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/BridgeOSUpdateCustomer.pkm",
-          "Size": 570700815,
-          "URL": "https://swcdn.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/BridgeOSUpdateCustomer.pkg"
+          "Digest": "1a7b2378233d2922fcc0ea7cde1590bcda12c1de",
+          "IntegrityDataSize": 104,
+          "IntegrityDataURL": "https://swcdn.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/BridgeOSBrain.pkg.integrityDataV1",
+          "MetadataURL": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/BridgeOSBrain.pkm",
+          "Size": 1720407,
+          "URL": "https://swcdn.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/BridgeOSBrain.pkg"
         },
         {
-          "Digest": "b2c9b7751ed29aa7a49713899eaed1a16f914ff0",
-          "IntegrityDataSize": 104,
-          "IntegrityDataURL": "https://swcdn.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/BridgeOSBrain.pkg.integrityDataV1",
-          "MetadataURL": "https://swdist.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/BridgeOSBrain.pkm",
-          "Size": 1720408,
-          "URL": "https://swcdn.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/BridgeOSBrain.pkg"
+          "Digest": "c77efca4e8263be427b48c8610f24ff47d4be86f",
+          "IntegrityDataSize": 2048,
+          "IntegrityDataURL": "https://swcdn.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/BridgeOSUpdateCustomer.pkg.integrityDataV1",
+          "MetadataURL": "https://swdist.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/BridgeOSUpdateCustomer.pkm",
+          "Size": 570700816,
+          "URL": "https://swcdn.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/BridgeOSUpdateCustomer.pkg"
         }
       ],
-      "PostDate": "2026-11-16T19:23:23Z",
-      "ServerMetadataURL": "https://swcdn.apple.com/content/downloads/28/54/142-68039-A_GNGK3N86E8/de8vnl2noqszz6dcoq0kksilawoonzx3hj/BridgeOSUpdateCustomer.smd"
+      "PostDate": "2026-11-30T21:58:43Z",
+      "ServerMetadataURL": "https://swcdn.apple.com/content/downloads/07/23/142-68502-A_IMFP9WOSMK/t044i4bhz4me7b0r7tv50cl3ekxu2884in/BridgeOSUpdateCustomer.smd"
     },
     "142-70145": {
       "Distributions": {
